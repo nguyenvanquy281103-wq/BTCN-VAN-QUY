@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>Nguyễn Văn Quý - Kỹ Sư Xây Dựng & Giảng Viên Chuyên Ngành Xây Dựng</title>
+    <meta name="description" content="Portfolio chuyên nghiệp của Nguyễn Văn Quý - Kỹ sư xây dựng với 7 năm kinh nghiệm trong quản lý dự án, thiết kế, thi công và giảng dạy chuyên ngành xây dựng.">
+    <meta name="keywords" content="kỹ sư xây dựng, quản lý dự án xây dựng, giảng viên xây dựng, thiết kế kết cấu, BIM, AutoCAD, Revit, ETABS, thi công xây dựng">
+    <meta name="author" content="Nguyễn Văn Quý">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Nguyễn Văn Quý - Kỹ Sư Xây Dựng & Giảng Viên">
+    <meta property="og:description" content="Portfolio chuyên nghiệp - 7 năm kinh nghiệm quản lý dự án và giảng dạy xây dựng">
+    <meta property="og:type" content="website">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <p>Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="logo">
+                    <span class="logo-icon">🏗️</span>
+                    <span class="logo-text">NGUYỄN VĂN QUÝ</span>
+                </a>
+                
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link active">Trang Chủ</a></li>
+                        <li><a href="#about" class="nav-link">Giới Thiệu</a></li>
+                        <li><a href="#experience" class="nav-link">Kinh Nghiệm</a></li>
+                        <li><a href="#skills" class="nav-link">Kỹ Năng</a></li>
+                        <li><a href="#portfolio" class="nav-link">Dự Án</a></li>
+                        <li><a href="#contact" class="nav-link">Liên Hệ</a></li>
+                    </ul>
+                </div>
+                
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-particles"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-label">
+                        <i class="fas fa-hard-hat"></i>
+                        <span>Chuyên Gia Xây Dựng</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Xin chào, Tôi là<br>
+                        <span class="gradient-text">NGUYỄN VĂN QUÝ</span>
+                    </h1>
+                    <div class="hero-subtitle">
+                        <span class="typing-text" id="typingText"></span>
+                        <span class="cursor">|</span>
+                    </div>
+                    <p class="hero-description">
+                        7 năm kinh nghiệm trong lĩnh vực quản lý dự án, thiết kế và thi công xây dựng. 
+                        Chuyên gia giảng dạy chuyên ngành xây dựng tại trường cao đẳng nghề.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i>
+                            Liên Hệ Ngay
+                        </a>
+                        <a href="#portfolio" class="btn btn-secondary">
+                            <i class="fas fa-briefcase"></i>
+                            Xem Portfolio
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="7">0</div>
+                            <div class="stat-label">Năm Kinh Nghiệm</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="50">0</div>
+                            <div class="stat-label">Dự Án Hoàn Thành</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="500">0</div>
+                            <div class="stat-label">Học Viên Đào Tạo</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="98">0</div>
+                            <div class="stat-label">% Hài Lòng</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <!-- THAY ẢNH ĐẠI DIỆN TẠI ĐÂY -->
+                    <!-- Chỉ cần thay file avatar.jpg trong thư mục public/images là tự cập nhật -->
+                    <div class="image-wrapper">
+                        <img src="/images/avatar.jpg" alt="Nguyễn Văn Quý - Kỹ Sư Xây Dựng" class="profile-image">
+                        <div class="image-border"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Cuộn xuống</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Tìm Hiểu Về Tôi</span>
+                <h2 class="section-title">Giới Thiệu Bản Thân</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 class="about-subtitle">Kỹ Sư Xây Dựng | Chuyên Gia Quản Lý Dự Án | Giảng Viên Chuyên Ngành</h3>
+                    <p>
+                        Với hơn <strong>7 năm kinh nghiệm</strong> trong ngành xây dựng, tôi đã tích lũy được kiến thức sâu rộng 
+                        và kỹ năng chuyên môn vững vàng trong các lĩnh vực <strong>quản lý dự án, thiết kế kết cấu, giám sát 
+                        thi công</strong> và <strong>đào tạo nhân lực</strong> chất lượng cao.
+                    </p>
+                    <p>
+                        Tôi đã trực tiếp tham gia và chủ trì hàng chục dự án xây dựng quy mô lớn, từ nhà phố, biệt thự cao cấp 
+                        đến các công trình dân dụng và công nghiệp. Kinh nghiệm thực tế kết hợp với nền tảng học thuật vững chắc 
+                        giúp tôi mang đến những giải pháp tối ưu, sáng tạo và khả thi cho mọi dự án.
+                    </p>
+                    <p>
+                        Bên cạnh vai trò kỹ sư, tôi cũng tự hào là một <strong>giảng viên chuyên ngành xây dựng</strong> tại 
+                        trường cao đẳng nghề, nơi tôi truyền đạt kiến thức, kinh nghiệm thực tế và đam mê nghề nghiệp cho thế hệ 
+                        kỹ sư trẻ. Sứ mệnh của tôi là không chỉ xây dựng công trình chất lượng mà còn xây dựng thế hệ kỹ sư 
+                        tài năng cho ngành xây dựng Việt Nam.
+                    </p>
+                    
+                    <div class="about-values">
+                        <h4><i class="fas fa-bullseye"></i> Mục Tiêu Nghề Nghiệp</h4>
+                        <p>
+                            Phát triển sự nghiệp chuyên sâu trong lĩnh vực quản lý dự án, thi công và đào tạo kỹ thuật xây dựng, 
+                            đồng thời tạo ra các giá trị thực tiễn cho cộng đồng và doanh nghiệp xây dựng. Hướng tới trở thành 
+                            chuyên gia hàng đầu trong ứng dụng công nghệ BIM và quản lý dự án hiện đại.
+                        </p>
+                    </div>
+                    
+                    <div class="about-values">
+                        <h4><i class="fas fa-heart"></i> Triết Lý Làm Việc</h4>
+                        <p>
+                            "Chất lượng là nền tảng, sáng tạo là động lực, và sự tận tâm là chìa khóa thành công." 
+                            Tôi tin rằng mỗi công trình xây dựng không chỉ là kết quả của kỹ thuật mà còn là tác phẩm nghệ thuật 
+                            thể hiện tầm nhìn và trách nhiệm của người kiến tạo.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h4>Thành Tựu Nổi Bật</h4>
+                        <ul class="highlight-list">
+                            <li><i class="fas fa-check-circle"></i> Chủ trì thiết kế và thi công hơn 50 dự án thành công</li>
+                            <li><i class="fas fa-check-circle"></i> Đào tạo hơn 500 sinh viên chuyên ngành xây dựng</li>
+                            <li><i class="fas fa-check-circle"></i> Chứng chỉ hành nghề hạng III: Thiết kế, Giám sát, Định giá</li>
+                            <li><i class="fas fa-check-circle"></i> Chuyên gia ứng dụng BIM trong quản lý dự án</li>
+                            <li><i class="fas fa-check-circle"></i> Tỷ lệ hài lòng của khách hàng đạt 98%</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4>Giá Trị Cốt Lõi</h4>
+                        <ul class="highlight-list">
+                            <li><i class="fas fa-shield-alt"></i> <strong>Uy tín:</strong> Cam kết chất lượng và tiến độ</li>
+                            <li><i class="fas fa-lightbulb"></i> <strong>Sáng tạo:</strong> Giải pháp tối ưu và hiệu quả</li>
+                            <li><i class="fas fa-handshake"></i> <strong>Tận tâm:</strong> Đồng hành cùng khách hàng</li>
+                            <li><i class="fas fa-graduation-cap"></i> <strong>Chuyên nghiệp:</strong> Chuẩn mực quốc tế</li>
+                            <li><i class="fas fa-users"></i> <strong>Trách nhiệm:</strong> Với cộng đồng và xã hội</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Lộ Trình Sự Nghiệp</span>
+                <h2 class="section-title">Kinh Nghiệm Làm Việc</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">
+                            <i class="far fa-calendar-alt"></i>
+                            2021 - Hiện tại
+                        </div>
+                        <h3 class="timeline-title">Chủ Trì Thiết Kế Kết Cấu & Kiến Trúc</h3>
+                        <h4 class="timeline-company">
+                            <i class="fas fa-briefcase"></i>
+                            Công ty TNHH Xây dựng Kế Nguyên
+                        </h4>
+                        <p class="timeline-description">
+                            Đảm nhận vai trò chủ trì các dự án thiết kế kết cấu và kiến trúc quy mô lớn, quản lý đội ngũ 
+                            kỹ sư, điều phối quy trình thiết kế và đảm bảo chất lượng kỹ thuật.
+                        </p>
+                        <ul class="timeline-achievements">
+                            <li><i class="fas fa-star"></i> Chủ trì thiết kế hơn 30 dự án nhà phố, biệt thự cao cấp</li>
+                            <li><i class="fas fa-star"></i> Triển khai thành công quy trình BIM cho công ty</li>
+                            <li><i class="fas fa-star"></i> Tối ưu hóa quy trình thiết kế, tiết kiệm 25% thời gian</li>
+                            <li><i class="fas fa-star"></i> Quản lý và phát triển đội ngũ 8 kỹ sư thiết kế</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">
+                            <i class="far fa-calendar-alt"></i>
+                            2019 - 2021
+                        </div>
+                        <h3 class="timeline-title">Kỹ Sư Thiết Kế Kết Cấu</h3>
+                        <h4 class="timeline-company">
+                            <i class="fas fa-briefcase"></i>
+                            Công ty Tư vấn & Xây dựng KTC
+                        </h4>
+                        <p class="timeline-description">
+                            Thực hiện thiết kế kết cấu các công trình dân dụng và công nghiệp, phân tích tải trọng, 
+                            tính toán và kiểm tra kết cấu bằng phần mềm chuyên dụng.
+                        </p>
+                        <ul class="timeline-achievements">
+                            <li><i class="fas fa-star"></i> Thiết kế kết cấu cho 20+ công trình quy mô trung và lớn</li>
+                            <li><i class="fas fa-star"></i> Thành thạo ETABS, SAP2000 trong phân tích kết cấu</li>
+                            <li><i class="fas fa-star"></i> Tối ưu hóa giải pháp kết cấu, tiết kiệm 15% vật liệu</li>
+                            <li><i class="fas fa-star"></i> Phối hợp chặt chẽ với đội thi công đảm bảo chất lượng</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">
+                            <i class="far fa-calendar-alt"></i>
+                            2018 - 2019
+                        </div>
+                        <h3 class="timeline-title">Phó Phòng Thiết Kế Kết Cấu / Nhân Viên Kinh Doanh</h3>
+                        <h4 class="timeline-company">
+                            <i class="fas fa-briefcase"></i>
+                            Công ty CP Xây dựng Thiên Thanh
+                        </h4>
+                        <p class="timeline-description">
+                            Kết hợp vai trò quản lý kỹ thuật và phát triển kinh doanh, tư vấn giải pháp xây dựng 
+                            cho khách hàng và điều phối đội ngũ thiết kế.
+                        </p>
+                        <ul class="timeline-achievements">
+                            <li><i class="fas fa-star"></i> Quản lý phòng thiết kế với 6 kỹ sư</li>
+                            <li><i class="fas fa-star"></i> Tư vấn và ký kết 15+ hợp đồng thiết kế - thi công</li>
+                            <li><i class="fas fa-star"></i> Tăng doanh thu bộ phận thiết kế 40% trong 1 năm</li>
+                            <li><i class="fas fa-star"></i> Xây dựng quy trình chuẩn hóa thiết kế cho công ty</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">
+                            <i class="far fa-calendar-alt"></i>
+                            2017 - Hiện tại
+                        </div>
+                        <h3 class="timeline-title">Freelancer Thiết Kế</h3>
+                        <h4 class="timeline-company">
+                            <i class="fas fa-briefcase"></i>
+                            Xây nhà online xNao, An Gia Phát, Bách Khoa
+                        </h4>
+                        <p class="timeline-description">
+                            Cung cấp dịch vụ thiết kế kiến trúc và kết cấu độc lập cho các đơn vị xây dựng và 
+                            khách hàng cá nhân, tư vấn giải pháp tối ưu cho từng dự án.
+                        </p>
+                        <ul class="timeline-achievements">
+                            <li><i class="fas fa-star"></i> Hoàn thành 40+ dự án thiết kế freelance</li>
+                            <li><i class="fas fa-star"></i> Tỷ lệ khách hàng quay lại và giới thiệu đạt 85%</li>
+                            <li><i class="fas fa-star"></i> Chuyên thiết kế nhà phố, biệt thự theo phong cách hiện đại</li>
+                            <li><i class="fas fa-star"></i> Ứng dụng công nghệ 3D render nâng cao trải nghiệm khách hàng</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 5 - Teaching -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">
+                            <i class="far fa-calendar-alt"></i>
+                            2018 - Hiện tại
+                        </div>
+                        <h3 class="timeline-title">Giảng Viên Chuyên Ngành Xây Dựng</h3>
+                        <h4 class="timeline-company">
+                            <i class="fas fa-university"></i>
+                            Trường Cao Đẳng Nghề
+                        </h4>
+                        <p class="timeline-description">
+                            Giảng dạy các môn chuyên ngành xây dựng, truyền đạt kinh nghiệm thực tế và hướng dẫn 
+                            sinh viên thực hành các dự án thực tế.
+                        </p>
+                        <ul class="timeline-achievements">
+                            <li><i class="fas fa-star"></i> Đào tạo hơn 500 sinh viên chuyên ngành xây dựng</li>
+                            <li><i class="fas fa-star"></i> Phát triển chương trình học kết hợp lý thuyết và thực hành</li>
+                            <li><i class="fas fa-star"></i> Hướng dẫn sinh viên tham gia các dự án xây dựng thực tế</li>
+                            <li><i class="fas fa-star"></i> Nhận đánh giá cao từ sinh viên và nhà trường</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Học Vấn</span>
+                <h2 class="section-title">Trình Độ & Chứng Chỉ</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-content">
+                        <div class="education-level">BẮC ĐẠI HỌC</div>
+                        <h3 class="education-title">Kỹ Thuật Xây Dựng</h3>
+                        <h4 class="education-school">
+                            <i class="fas fa-university"></i>
+                            Đại học Cần Thơ
+                        </h4>
+                        <div class="education-date">
+                            <i class="far fa-calendar-alt"></i>
+                            2016 - 2021
+                        </div>
+                        <div class="education-grade">
+                            <i class="fas fa-medal"></i>
+                            Xếp loại: <strong>Giỏi</strong>
+                        </div>
+                        <p class="education-description">
+                            Chuyên sâu về kết cấu công trình, vật liệu xây dựng, quản lý dự án và công nghệ thi công. 
+                            Tốt nghiệp với luận văn đạt điểm cao về ứng dụng BIM trong quản lý dự án xây dựng.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="education-card highlight">
+                    <div class="education-badge">Đang Theo Học</div>
+                    <div class="education-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="education-content">
+                        <div class="education-level">CAO HỌC</div>
+                        <h3 class="education-title">Kỹ Thuật Xây Dựng</h3>
+                        <h4 class="education-school">
+                            <i class="fas fa-university"></i>
+                            Chương trình Thạc sĩ
+                        </h4>
+                        <div class="education-date">
+                            <i class="far fa-calendar-alt"></i>
+                            2023 - Hiện tại
+                        </div>
+                        <p class="education-description">
+                            Nghiên cứu chuyên sâu về quản lý dự án xây dựng hiện đại, ứng dụng công nghệ 4.0 và 
+                            phương pháp thi công tiên tiến. Hướng đến trở thành chuyên gia quản lý dự án cấp cao.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="certificates-section">
+                <h3 class="certificates-title">
+                    <i class="fas fa-certificate"></i>
+                    Chứng Chỉ Hành Nghề
+                </h3>
+                <div class="certificates-grid">
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-pencil-alt"></i>
+                        </div>
+                        <h4>Chứng Chỉ Thiết Kế</h4>
+                        <p>Hạng III</p>
+                    </div>
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h4>Chứng Chỉ Giám Sát</h4>
+                        <p>Hạng III</p>
+                    </div>
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <h4>Chứng Chỉ Định Giá</h4>
+                        <p>Hạng III</p>
+                    </div>
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <h4>Chứng Chỉ BIM</h4>
+                        <p>Professional Level</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Năng Lực Chuyên Môn</span>
+                <h2 class="section-title">Kỹ Năng & Chuyên Môn</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="skills-container">
+                <!-- Professional Skills -->
+                <div class="skills-category">
+                    <h3 class="skills-category-title">
+                        <i class="fas fa-tools"></i>
+                        Kỹ Năng Chuyên Môn
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Quản Lý Dự Án Xây Dựng</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Giám Sát Thi Công</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Thiết Kế Kết Cấu</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">BIM (Building Information Modeling)</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Thiết Kế Kiến Trúc</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Bóc Tách Khối Lượng</span>
+                                <span class="skill-percentage">93%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="93"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Dự Toán Công Trình</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Software Skills -->
+                <div class="skills-category">
+                    <h3 class="skills-category-title">
+                        <i class="fas fa-laptop-code"></i>
+                        Phần Mềm Chuyên Dụng
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">AutoCAD</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Revit Architecture & Structure</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">ETABS / SAP2000</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">SketchUp</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">V-Ray Rendering</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Microsoft Office (Excel, Project)</span>
+                                <span class="skill-percentage">93%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="93"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Phần mềm Dự toán (Dự toán GXD)</span>
+                                <span class="skill-percentage">87%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="87"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skills-category">
+                    <h3 class="skills-category-title">
+                        <i class="fas fa-users"></i>
+                        Kỹ Năng Mềm
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Lãnh Đạo & Quản Lý Nhóm</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Thuyết Trình & Giao Tiếp</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Đào Tạo & Giảng Dạy</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Làm Việc Nhóm</span>
+                                <span class="skill-percentage">94%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="94"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Giải Quyết Vấn Đề</span>
+                                <span class="skill-percentage">91%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="91"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Tư Duy Phản Biện</span>
+                                <span class="skill-percentage">89%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="89"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Dự Án Tiêu Biểu</span>
+                <h2 class="section-title">Portfolio Dự Án</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">
+                    Khám phá các dự án xây dựng mà tôi đã tham gia thiết kế, quản lý và thi công thành công
+                </p>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <!-- THAY ẢNH DỰ ÁN TẠI ĐÂY -->
+                        <img src="/images/project-1.jpg" alt="Thiết kế Nhà Phố Hiện Đại">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Thiết Kế Nhà Phố Hiện Đại 3 Tầng</h3>
+                                <p>Thiết kế kiến trúc và kết cấu nhà phố 5x20m phong cách hiện đại, tối ưu không gian sống</p>
+                                <div class="portfolio-tech">
+                                    <span><i class="fas fa-tools"></i> AutoCAD</span>
+                                    <span><i class="fas fa-cube"></i> SketchUp</span>
+                                    <span><i class="fas fa-calculator"></i> ETABS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Nhà Phố Hiện Đại</h3>
+                        <span class="portfolio-category">Thiết Kế Kiến Trúc & Kết Cấu</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <!-- THAY ẢNH DỰ ÁN TẠI ĐÂY -->
+                        <img src="/images/project-2.jpg" alt="Biệt Thự Vườn Cao Cấp">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Biệt Thự Vườn Cao Cấp 2 Tầng</h3>
+                                <p>Dự án biệt thự vườn 15x25m kết hợp hài hòa giữa kiến trúc hiện đại và thiên nhiên</p>
+                                <div class="portfolio-tech">
+                                    <span><i class="fas fa-tools"></i> Revit</span>
+                                    <span><i class="fas fa-cube"></i> 3D Rendering</span>
+                                    <span><i class="fas fa-chart-line"></i> BIM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Biệt Thự Vườn Cao Cấp</h3>
+                        <span class="portfolio-category">BIM & 3D Visualization</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <!-- THAY ẢNH DỰ ÁN TẠI ĐÂY -->
+                        <img src="/images/project-3.jpg" alt="Công Trình Dân Dụng">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Trung Tâm Thương Mại 5 Tầng</h3>
+                                <p>Quản lý dự án và giám sát thi công trung tâm thương mại quy mô lớn</p>
+                                <div class="portfolio-tech">
+                                    <span><i class="fas fa-hard-hat"></i> Quản Lý Dự Án</span>
+                                    <span><i class="fas fa-clipboard-check"></i> Giám Sát</span>
+                                    <span><i class="fas fa-calculator"></i> Dự Toán</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Trung Tâm Thương Mại</h3>
+                        <span class="portfolio-category">Quản Lý & Giám Sát Thi Công</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <!-- THAY ẢNH DỰ ÁN TẠI ĐÂY -->
+                        <img src="/images/project-4.jpg" alt="Thi Công Thực Tế">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Dự Án Nhà Máy Sản Xuất</h3>
+                                <p>Thiết kế kết cấu và giám sát thi công nhà máy sản xuất 3000m²</p>
+                                <div class="portfolio-tech">
+                                    <span><i class="fas fa-industry"></i> Công Nghiệp</span>
+                                    <span><i class="fas fa-calculator"></i> SAP2000</span>
+                                    <span><i class="fas fa-tasks"></i> Quản Lý Tiến Độ</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Nhà Máy Sản Xuất</h3>
+                        <span class="portfolio-category">Thiết Kế Công Trình Công Nghiệp</span>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <!-- THAY ẢNH DỰ ÁN TẠI ĐÂY -->
+                        <img src="/images/project-5.jpg" alt="Dự Án BIM">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Khu Nhà Ở Cao Tầng - Dự Án BIM</h3>
+                                <p>Ứng dụng công nghệ BIM toàn diện trong dự án nhà ở cao tầng 12 tầng</p>
+                                <div class="portfolio-tech">
+                                    <span><i class="fas fa-cube"></i> Revit BIM</span>
+                                    <span><i class="fas fa-project-diagram"></i> Navisworks</span>
+                                    <span><i class="fas fa-sync"></i> 4D Simulation</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Nhà Ở Cao Tầng BIM</h3>
+                        <span class="portfolio-category">BIM Technology Application</span>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <!-- THAY ẢNH DỰ ÁN TẠI ĐÂY -->
+                        <img src="/images/project-6.jpg" alt="Dự Án Giảng Dạy">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Dự Án Thực Hành Sinh Viên</h3>
+                                <p>Hướng dẫn sinh viên thiết kế và thi công mô hình nhà 2 tầng thực tế</p>
+                                <div class="portfolio-tech">
+                                    <span><i class="fas fa-graduation-cap"></i> Giảng Dạy</span>
+                                    <span><i class="fas fa-users"></i> Thực Hành</span>
+                                    <span><i class="fas fa-hands-helping"></i> Mentor</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Dự Án Giảng Dạy</h3>
+                        <span class="portfolio-category">Đào Tạo & Thực Hành</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Liên Hệ</span>
+                <h2 class="section-title">Kết Nối Với Tôi</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">
+                    Hãy liên hệ với tôi để thảo luận về dự án hoặc cơ hội hợp tác
+                </p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Thông Tin Liên Hệ</h3>
+                    <p class="contact-intro">
+                        Tôi luôn sẵn sàng lắng nghe và tư vấn cho các dự án xây dựng của bạn. 
+                        Đừng ngần ngại liên hệ với tôi qua các kênh dưới đây.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Số Điện Thoại</h4>
+                                <a href="tel:0774043543">077.404.3543</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:nguyenvanquy281103@gmail.com">nguyenvanquy281103@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Địa Điểm</h4>
+                                <p>Việt Nam</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Thời Gian Làm Việc</h4>
+                                <p>Thứ 2 - Thứ 7: 8:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Kết Nối Mạng Xã Hội</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon facebook" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-icon linkedin" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-icon instagram" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-icon youtube" aria-label="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">
+                                    <i class="fas fa-user"></i>
+                                    Họ và Tên
+                                </label>
+                                <input type="text" id="name" name="name" required placeholder="Nhập họ và tên của bạn">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">
+                                    <i class="fas fa-envelope"></i>
+                                    Email
+                                </label>
+                                <input type="email" id="email" name="email" required placeholder="Nhập email của bạn">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">
+                                    <i class="fas fa-phone"></i>
+                                    Số Điện Thoại
+                                </label>
+                                <input type="tel" id="phone" name="phone" placeholder="Nhập số điện thoại">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">
+                                    <i class="fas fa-tag"></i>
+                                    Chủ Đề
+                                </label>
+                                <input type="text" id="subject" name="subject" placeholder="Chủ đề liên hệ">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">
+                                <i class="fas fa-comment-dots"></i>
+                                Nội Dung
+                            </label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Nhập nội dung tin nhắn của bạn..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Gửi Tin Nhắn
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Google Maps Placeholder -->
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <p>Vị trí có thể được hiển thị tại đây</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>NGUYỄN VĂN QUÝ</h3>
+                    <p>Kỹ sư xây dựng chuyên nghiệp với 7 năm kinh nghiệm trong quản lý dự án, thiết kế và giảng dạy.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Liên Kết Nhanh</h4>
+                    <ul>
+                        <li><a href="#home">Trang Chủ</a></li>
+                        <li><a href="#about">Giới Thiệu</a></li>
+                        <li><a href="#experience">Kinh Nghiệm</a></li>
+                        <li><a href="#portfolio">Dự Án</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Dịch Vụ</h4>
+                    <ul>
+                        <li><a href="#skills">Thiết Kế Xây Dựng</a></li>
+                        <li><a href="#skills">Quản Lý Dự Án</a></li>
+                        <li><a href="#skills">Giám Sát Thi Công</a></li>
+                        <li><a href="#skills">Đào Tạo & Tư Vấn</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Liên Hệ</h4>
+                    <ul>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:0774043543">077.404.3543</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:nguyenvanquy281103@gmail.com">nguyenvanquy281103@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Nguyễn Văn Quý. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> by Professional Engineer</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script type="module" src="/script.js"></script>
+</body>
+</html>
